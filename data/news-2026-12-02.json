@@ -1,0 +1,53 @@
+{
+  "collectedAt": "2026-12-02T05:58:00+09:00",
+  "items": [
+    {
+      "score": 99,
+      "articleDate": "2026-12-01",
+      "category": "경제·산업외교",
+      "keyword": "11월 수출 월간 역대 최대·반도체 630억달러",
+      "title": "11월 수출 1216억弗 '역대 최대'…반도체 630억弗로 절반 넘어(종합)",
+      "url": "https://www.newsis.com/view/NISX20261201_0003890241"
+    },
+    {
+      "score": 95,
+      "articleDate": "2026-11-30",
+      "category": "방산·항공우주",
+      "keyword": "K9 탄착오차 6분의 1로 줄이는 국산 탄도수정신관",
+      "title": "방사청-한화에어로, 1700억 규모 '탄도수정신관' 계약 체결",
+      "url": "https://www.newsis.com/view/NISX20261130_0003888122"
+    },
+    {
+      "score": 92,
+      "articleDate": "2026-11-30",
+      "category": "AI·반도체",
+      "keyword": "GPU 한 장으로 구동되는 국산 추론·에이전틱 AI 모델",
+      "title": "KT, '믿:음 K 3.0 프로' 공개…고난도 추론·코딩 성능 강화",
+      "url": "https://m.etnews.com/20261130000131"
+    },
+    {
+      "score": 90,
+      "articleDate": "2026-12-01",
+      "category": "조선·중공업",
+      "keyword": "삼성중공업 LNG선·셔틀탱커 2척 5354억원 수주",
+      "title": "삼성중공업, LNG선·셔틀탱커 5354억원 수주…연간 목표 달성 가시화",
+      "url": "https://www.newspim.com/news/view/20261201000286"
+    },
+    {
+      "score": 88,
+      "articleDate": "2026-12-01",
+      "category": "AI·반도체",
+      "keyword": "데이터센터용 고성능 ASIC 287억원 설계·개발 수주",
+      "title": "세미파이브, 287억 규모 데이터센터용 고성능 반도체 ASIC 수주",
+      "url": "https://www.newsis.com/view/NISX20261201_0003890179"
+    },
+    {
+      "score": 85,
+      "articleDate": "2026-11-30",
+      "category": "방산·항공우주",
+      "keyword": "누리호 발사 환경을 반영한 한국형 위성시험 규격",
+      "title": "누리호·우주환경 반영한 한국형 인공위성 시험 규격 첫 제정",
+      "url": "https://www.hankookilbo.com/news/article/A2026113013330001369"
+    }
+  ]
+}
