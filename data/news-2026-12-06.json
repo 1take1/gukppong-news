@@ -1,0 +1,61 @@
+{
+  "collectedAt": "2026-12-06T22:30:04+09:00",
+  "items": [
+    {
+      "score": 96,
+      "articleDate": "2026-12-04",
+      "category": "AI·반도체",
+      "keyword": "삼성전자 국내 기업 첫 2000억달러 수출의 탑·AI 메모리",
+      "title": "삼성전자, 사상 첫 2000억 달러 수출의 탑…SK하이닉스 700억 달러",
+      "url": "https://www.newspim.com/news/view/20261204000400"
+    },
+    {
+      "score": 94,
+      "articleDate": "2026-12-04",
+      "category": "방산·항공우주",
+      "keyword": "초소형 SAR 군집위성 개발·3,350억원 계약",
+      "title": "한화시스템, 3천350억원 규모 초소형 SAR 군집위성 개발 계약",
+      "url": "https://www.yna.co.kr/view/AKR20261204061900003"
+    },
+    {
+      "score": 89,
+      "articleDate": "2026-12-06",
+      "category": "연구성과·세계최초기술",
+      "keyword": "이산화탄소→에탄올 촉매·생산 효율 1.9배",
+      "title": "이산화탄소를 에탄올로…KIST, 생산 효율 2배 높인 촉매 개발",
+      "url": "https://www.yna.co.kr/view/AKR20261204160500017?section=society%2Fenvironment"
+    },
+    {
+      "score": 86,
+      "articleDate": "2026-12-06",
+      "category": "경제·산업외교",
+      "keyword": "K-뷰티용품 특허등록 점유율 26.8%·세계 1위",
+      "title": "세계 주요국 뷰티용품 특허등록, 한국이 26.8%로 1위",
+      "url": "https://www.yna.co.kr/view/AKR20261204131900063?section=local%2Fdaejeon-chungnam-sejong%2Findex"
+    },
+    {
+      "score": 83,
+      "articleDate": "2026-12-06",
+      "category": "경제·산업외교",
+      "keyword": "2027년 수출 1.4조달러 전망·반도체 수출 36.7% 증가 예상",
+      "title": "무협 “내년 수출 1조4천억달러…반도체·컴퓨터 30%대 증가”",
+      "url": "https://www.yna.co.kr/view/AKR20261206013800003"
+    },
+    {
+      "score": 80,
+      "articleDate": "2026-12-06",
+      "category": "AI·반도체",
+      "keyword": "한국 반도체 수출의 14.2%·베트남 공급망 거점",
+      "title": "韓 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상",
+      "url": "https://www.yna.co.kr/view/AKR20261205039900003"
+    },
+    {
+      "score": 76,
+      "articleDate": "2026-12-06",
+      "category": "자동차·로봇",
+      "keyword": "친환경차 부품·테슬라·GM 납품·3억달러 수출",
+      "title": "친환경 車 흡음재 생산…테슬라·GM에도 납품",
+      "url": "https://www.hankyung.com/article/2026120618491"
+    }
+  ]
+}
