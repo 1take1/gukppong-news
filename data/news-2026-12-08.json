@@ -1,0 +1,53 @@
+{
+  "collectedAt": "2026-12-08T06:01:42+09:00",
+  "items": [
+    {
+      "score": 92,
+      "articleDate": "2026-12-03",
+      "category": "자동차·로봇",
+      "keyword": "30년 만의 국내 신공장·2조6천억원 투자·전기차 연 20만대 생산",
+      "title": "현대차, 30년만에 국내 신공장…정의선 \"미래 모빌리티 이정표\"(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261203039851003"
+    },
+    {
+      "score": 89,
+      "articleDate": "2026-12-07",
+      "category": "연구성과·세계최초기술",
+      "keyword": "GPS 음영 실내 길안내 오차 3m·차량 위치오차 5cm 이하·위치보정 SW 국산화",
+      "title": "LX, 실내 위치정보·AI 안전기술 개발…현장 보급 '눈앞'",
+      "url": "https://www.newspim.com/news/view/20261207001056"
+    },
+    {
+      "score": 84,
+      "articleDate": "2026-12-03",
+      "category": "AI·반도체",
+      "keyword": "KAIST CHASE 상태변화 탐지 AI·기존 모델 대비 탐지 성능 최대 202.5% 향상",
+      "title": "교묘히 바뀐 사기 계정도 탐지…KAIST, '추적 AI' 개발",
+      "url": "https://www.yna.co.kr/view/AKR20261203060300063"
+    },
+    {
+      "score": 82,
+      "articleDate": "2026-12-01",
+      "category": "방산·항공우주",
+      "keyword": "LIG D&A 유도무기 해성·해궁·신궁 NATO AQAP-2110 품질인증",
+      "title": "LIG D&A, 나토 품질보증 인증 획득…\"글로벌시장 공략 강화\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201041300003"
+    },
+    {
+      "score": 76,
+      "articleDate": "2026-12-04",
+      "category": "연구성과·세계최초기술",
+      "keyword": "난치성 뇌종양 후보물질 BTPB·전임상 붕소 전달 6.7배·동물모델 생존 10일→17일",
+      "title": "난치성 뇌종양 치료 효과 6.7배 높인 후보물질 개발",
+      "url": "https://www.yna.co.kr/view/AKR20261203179200017"
+    },
+    {
+      "score": 72,
+      "articleDate": "2026-12-07",
+      "category": "조선·중공업",
+      "keyword": "한화오션 칠레 맞춤형 호위함·잠수함 제안·중남미 해양방산 진출",
+      "title": "한화오션, 칠레서 해양방산 세일즈…맞춤형 호위함·잠수함 소개",
+      "url": "https://www.yna.co.kr/view/AKR20261207084300003"
+    }
+  ]
+}
